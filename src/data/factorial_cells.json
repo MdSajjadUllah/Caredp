@@ -1,0 +1,58 @@
+[
+ {
+  "tag": "F000_dp_subspace",
+  "name": "Random subspace",
+  "auroc": 0.6601,
+  "eo": 0.027,
+  "eps_exposed": 7.754
+ },
+ {
+  "tag": "F001_guided",
+  "name": "Guided subspace",
+  "auroc": 0.6718,
+  "eo": 0.006,
+  "eps_exposed": 7.707
+ },
+ {
+  "tag": "F010_colocated",
+  "name": "Random subspace + fairness",
+  "auroc": 0.6598,
+  "eo": 0.0258,
+  "eps_exposed": 7.614
+ },
+ {
+  "tag": "F011_fair_guided",
+  "name": "Guided subspace + fairness",
+  "auroc": 0.6719,
+  "eo": 0.0115,
+  "eps_exposed": 7.658
+ },
+ {
+  "tag": "F100_tiers",
+  "name": "Tiers + random subspace",
+  "auroc": 0.6511,
+  "eo": 0.0252,
+  "eps_exposed": 3.808
+ },
+ {
+  "tag": "F101_tiers_guided",
+  "name": "Tiers + guided subspace",
+  "auroc": 0.6623,
+  "eo": 0.0137,
+  "eps_exposed": 3.945
+ },
+ {
+  "tag": "F110_tiers_fair",
+  "name": "Tiers + fairness",
+  "auroc": 0.6508,
+  "eo": 0.0249,
+  "eps_exposed": 3.777
+ },
+ {
+  "tag": "F111_caredp",
+  "name": "CARE-DP (ours)",
+  "auroc": 0.6613,
+  "eo": 0.0101,
+  "eps_exposed": 3.936
+ }
+]

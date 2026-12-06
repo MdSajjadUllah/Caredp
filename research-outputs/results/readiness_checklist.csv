@@ -1,0 +1,32 @@
+cell,check,value,status,if_not_pass
+4,ImageNet weights loaded for the frozen trunk,True,PASS,
+4,cached features reproduce the full forward pass (relative error < 1e-2),0.0011615402763709426,PASS,
+3,"no patient shared by train, test, controller and selection splits",0,PASS,
+3,no patient or image shared between any two splits (nih),"0 patients, 0 images",PASS,
+13,no patient or image shared between any two splits (chexpert),"0 patients, 0 images",PASS,
+9,test labels used only for final metrics (evaluation thresholds fixed on the public split),True,PASS,
+5,removing one patient changes the released sum by at most C (float64),True,PASS,
+5,float32/TF32 training path stays within C plus batching rounding jitter,True,PASS,
+11,RDP accountant never more than 0.5% below Opacus,True,PASS,
+11,canary signal matches the Gaussian theory in every tier (|z| < 3),True,PASS,
+11,one-run lower bound never exceeds the reported epsilon,True,PASS,
+11,leakage metric detects leakage when no noise is added,True,PASS,
+11,group labels follow the attribute after every rebuild,True,PASS,
+11,FedAvg aggregation equals the size-weighted mean,True,PASS,
+8,protected attribute (sex) fixed without test data,True,PASS,
+8,chosen attribute shows a gap above its null on public data under DP-SGD,False,WARN,the fairness coupling may stay neutral; report the coupling contrast as it comes out
+19,every planned run completed,126/126,PASS,
+19,no run failed,0,PASS,
+19,worst-case epsilon never exceeds the target,True,PASS,
+15,non-private utility ceiling (B0 macro AUROC >= 0.70),0.7489,PASS,
+15,fairness controller reweighted in F111 (share of rounds with weights below 1 > 0.2),0.1727,WARN,the coupling never reweighted; the F111 vs F111_uncoupled contrast then tests thresholds and tier compensation only
+15,key arms have 5 seeds,all,PASS,
+15,key metrics missing in < 5% of runs,0.0,PASS,
+9,"exposed-patient upload attack measured for F111, B1 and B10 in >= 90% of runs",1.0,PASS,
+9,the canary audit detects planted patients without DP (B0 canary AUC >= 0.70),0.5172,WARN,"the audit is weak even without noise, so DP arms near 0.5 say little; report realised epsilon as the primary privacy measure"
+9,"calibrated membership attack on ordinary patients without DP (B0 AUC, informative only)",0.5306,PASS,
+15,pre-specified primary hypotheses supported after Holm (TABLE 3a),1/5,WARN,"report each hypothesis as it came out; unsupported ones are findings, not failures of the code"
+8,DP learning rate chosen inside its public calibration grid,True,PASS,
+15,training exposure predicts the attack score under DP-SGD (B1 Spearman > 0),0.1443,PASS,
+14,minority stress test completed,18/18,PASS,
+15,explanations compared with a non-private reference in >= 90% of runs,1.0,PASS,

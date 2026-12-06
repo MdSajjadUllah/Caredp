@@ -1,0 +1,50 @@
+[
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "keep": 0.1,
+  "mb": 0.84,
+  "auroc": 0.6733,
+  "auroc_worst": 0.6755
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "keep": 0.2,
+  "mb": 1.68,
+  "auroc": 0.676,
+  "auroc_worst": 0.6782
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "keep": 0.35,
+  "mb": 2.94,
+  "auroc": 0.6736,
+  "auroc_worst": 0.6725
+ },
+ {
+  "arm": "B9_dp_topk_ef",
+  "name": "DP-SGD + Top-k (EF)",
+  "keep": 0.1,
+  "mb": 0.84,
+  "auroc": 0.6566,
+  "auroc_worst": 0.6572
+ },
+ {
+  "arm": "B9_dp_topk_ef",
+  "name": "DP-SGD + Top-k (EF)",
+  "keep": 0.2,
+  "mb": 1.68,
+  "auroc": 0.666,
+  "auroc_worst": 0.6676
+ },
+ {
+  "arm": "B9_dp_topk_ef",
+  "name": "DP-SGD + Top-k (EF)",
+  "keep": 0.35,
+  "mb": 2.94,
+  "auroc": 0.6697,
+  "auroc_worst": 0.6706
+ }
+]

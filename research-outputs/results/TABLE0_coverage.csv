@@ -1,0 +1,16 @@
+item,evidence,runs,status
+Federated learning across sites (FedAvg),"8 clients, audit E deviation reported",118,met
+"Differential privacy at several epsilon (RDP, Opacus-checked)","epsilon values run: [2.0, 4.0, 8.0, 16.0]",4,met
+"Fairness: equal opportunity in local training, EO and DP measured","class-standardised EO reweighting in training with a bootstrap range-test deadband on attribute sex (chosen on public data); standardised and per-class EO, demographic parity and equalised odds on test against a patient-level permutation null; other attribute as a secondary outcome",16,met
+Compression with at least 60-70% uplink saving,"subspace keeps 20% of coordinates in 8-bit stochastic quantisation -> 95% saving; float32 ablation; iso-bytes keep fractions 0.10, 0.35",11,met
+"Interaction study of privacy, fairness and compression","2x2x2 factorial, 24 of 24 runs, regression in TABLE 2",24,met
+Optimal trade-off analysis,"five-objective Pareto front and hypervolume (TABLE 5), public-split operating point (TABLE 12)",12,met
+Explainability: Grad-CAM and SHAP (GradientSHAP),"agreement with the non-private reference, across seeds and a model-to-model floor (TABLE 9)",52,met
+Validation on ChestX-ray14 and CheXpert,CheXpert: ran; transfer rows: 4,8,met
+"Report accuracy, fairness, bandwidth, explanation stability","TABLES 1, 7, 8, 9",16,met
+Risk-targeted privacy measured where it acts,"in-training canary audit, calibrated multi-round upload attack and per-patient realised epsilon (TABLES 3, 3a, 6, 13; fig15, fig23, fig26)",118,met
+Matched-bytes comparison of compression,guided subspace vs top-k+EF at three keep fractions (TABLE 8b; fig18),6,met
+Fairness under a minority-group stress test,"smallest group cut to 15% at every site, 6 arms (TABLE 14; fig24)",18,met
+Fair tuning: no arm tuned on test,"learning rate, clipping rule and model averaging per family chosen on the public selection split (TABLE 15)",36,met
+Comparison with published DP methods,"DP-SGD at the headline epsilon and at 4, SDP allocation rule, PDP-SGD, DP-SGD-F (public variant), top-k with error feedback (TABLES 1, 3, 3a)",11,met
+Where the cost of DP comes from,non-private vs clipping without noise vs DP-SGD (TABLE 16),1,met

@@ -1,0 +1,7 @@
+tables,level,basis
+"1, 2, 3, 7, 7b, 9",confirmatory,"3 seeds for every headline arm, 5 for the key arms; main claims come from the five pre-specified hypotheses of TABLE 3a (Holm-corrected), then TABLE 3 and TABLE 2"
+"13, 14, 14b",confirmatory,3 seeds; risk validity and minority stress
+"10, 10b",replication,"CheXpert, 2 seeds"
+"4, 5, 8b, 11, 14c",exploratory,"one seed (1337); report as trends, not as tested effects"
+"12, 15",selection,"operating point and learning rates chosen on the public selection split, reported on test"
+7c,design decision,protected attribute fixed on public data before any test evaluation

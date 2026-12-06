@@ -1,0 +1,116 @@
+@import "@fontsource-variable/inter";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper text-ink antialiased;
+    font-feature-settings: "cv11", "ss01";
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4 {
+    @apply text-ink;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+  a {
+    @apply text-brand underline-offset-2;
+  }
+  :focus-visible {
+    outline: 3px solid #1b4f8a;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: #d6e4f3;
+  }
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-xl border border-line bg-paper-card shadow-card;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.12em] text-ink-500;
+  }
+  .lead {
+    @apply text-lg text-ink-600;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold no-underline transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-secondary {
+    @apply btn border border-line bg-white text-ink hover:border-ink-400;
+  }
+  .prose-site p {
+    @apply mb-4 text-ink-600;
+  }
+  .prose-site strong {
+    @apply font-semibold text-ink;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.recharts-cartesian-axis-tick-value {
+  font-size: 12px;
+  fill: #3b4a60;
+}
+.recharts-legend-item-text {
+  color: #26364d !important;
+  font-size: 13px;
+}
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+/* Bar lists: label | bar | value on wide cards; label + value above a slim bar on narrow cards. */
+.barlist {
+  container-type: inline-size;
+}
+.barlist-row {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 13rem) 1fr 4.5rem;
+  align-items: center;
+  column-gap: 0.75rem;
+}
+@container (max-width: 27rem) {
+  .barlist-row {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.3rem;
+  }
+  .barlist-row > .bl-label { order: 1; }
+  .barlist-row > .bl-value { order: 2; }
+  .barlist-row > .bl-bar { order: 3; grid-column: 1 / -1; height: 0.75rem; }
+  .barlist-ref { grid-template-columns: 1fr; }
+  .barlist-ref > .bl-pad { display: none; }
+}

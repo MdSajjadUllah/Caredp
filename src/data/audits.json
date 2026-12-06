@@ -1,0 +1,239 @@
+{
+ "opacus": [
+  {
+   "q": 0.01,
+   "sigma": 1.0,
+   "steps": 500,
+   "ours": 1.661,
+   "opacus": 1.653,
+   "rel": 0.0049
+  },
+  {
+   "q": 0.05,
+   "sigma": 1.2,
+   "steps": 400,
+   "ours": 5.367,
+   "opacus": 5.289,
+   "rel": 0.0148
+  },
+  {
+   "q": 0.14,
+   "sigma": 1.8,
+   "steps": 175,
+   "ours": 5.817,
+   "opacus": 5.761,
+   "rel": 0.0097
+  },
+  {
+   "q": 0.06,
+   "sigma": 0.9,
+   "steps": 450,
+   "ours": 12.17,
+   "opacus": 11.866,
+   "rel": 0.0256
+  }
+ ],
+ "canary_mu": [
+  {
+   "mechanism": "uniform full-dimension",
+   "tier": 0,
+   "measured": 1.326,
+   "theory": 1.291
+  },
+  {
+   "mechanism": "tiered subspace",
+   "tier": 0,
+   "measured": 1.339,
+   "theory": 1.291
+  },
+  {
+   "mechanism": "tiered subspace",
+   "tier": 1,
+   "measured": 0.534,
+   "theory": 0.574
+  }
+ ],
+ "canary_bound": [
+  {
+   "mechanism": "uniform full-dimension",
+   "lower": 2.119,
+   "reported": 8.0
+  },
+  {
+   "mechanism": "tiered subspace",
+   "lower": 1.205,
+   "reported": 8.0
+  }
+ ],
+ "sensitivity": {
+  "tests": 8,
+  "passed": 8,
+  "max_change_over_bound": 1.0
+ },
+ "glr": [
+  {
+   "sigma": 0.0,
+   "glr": 0.0122
+  },
+  {
+   "sigma": 0.25,
+   "glr": 0.000465
+  },
+  {
+   "sigma": 1.0,
+   "glr": 0.000121
+  },
+  {
+   "sigma": 4.0,
+   "glr": 3.43e-05
+  },
+  {
+   "sigma": 16.0,
+   "glr": 1.27e-05
+  }
+ ],
+ "sdp_collapse": [
+  {
+   "records": 100,
+   "ratio": 1.02626
+  },
+  {
+   "records": 1000,
+   "ratio": 1.00301
+  },
+  {
+   "records": 5000,
+   "ratio": 1.00062
+  },
+  {
+   "records": 20000,
+   "ratio": 1.00015
+  }
+ ],
+ "checks": [
+  {
+   "check": "ImageNet weights loaded for the frozen trunk",
+   "status": "PASS"
+  },
+  {
+   "check": "cached features reproduce the full forward pass (relative error < 1e-2)",
+   "status": "PASS"
+  },
+  {
+   "check": "no patient shared by train, test, controller and selection splits",
+   "status": "PASS"
+  },
+  {
+   "check": "no patient or image shared between any two splits (nih)",
+   "status": "PASS"
+  },
+  {
+   "check": "no patient or image shared between any two splits (chexpert)",
+   "status": "PASS"
+  },
+  {
+   "check": "test labels used only for final metrics (evaluation thresholds fixed on the public split)",
+   "status": "PASS"
+  },
+  {
+   "check": "removing one patient changes the released sum by at most C (float64)",
+   "status": "PASS"
+  },
+  {
+   "check": "float32/TF32 training path stays within C plus batching rounding jitter",
+   "status": "PASS"
+  },
+  {
+   "check": "RDP accountant never more than 0.5% below Opacus",
+   "status": "PASS"
+  },
+  {
+   "check": "canary signal matches the Gaussian theory in every tier (|z| < 3)",
+   "status": "PASS"
+  },
+  {
+   "check": "one-run lower bound never exceeds the reported epsilon",
+   "status": "PASS"
+  },
+  {
+   "check": "leakage metric detects leakage when no noise is added",
+   "status": "PASS"
+  },
+  {
+   "check": "group labels follow the attribute after every rebuild",
+   "status": "PASS"
+  },
+  {
+   "check": "FedAvg aggregation equals the size-weighted mean",
+   "status": "PASS"
+  },
+  {
+   "check": "protected attribute (sex) fixed without test data",
+   "status": "PASS"
+  },
+  {
+   "check": "chosen attribute shows a gap above its null on public data under DP-SGD",
+   "status": "WARN"
+  },
+  {
+   "check": "every planned run completed",
+   "status": "PASS"
+  },
+  {
+   "check": "no run failed",
+   "status": "PASS"
+  },
+  {
+   "check": "worst-case epsilon never exceeds the target",
+   "status": "PASS"
+  },
+  {
+   "check": "non-private utility ceiling (B0 macro AUROC >= 0.70)",
+   "status": "PASS"
+  },
+  {
+   "check": "fairness controller reweighted in F111 (share of rounds with weights below 1 > 0.2)",
+   "status": "WARN"
+  },
+  {
+   "check": "key arms have 5 seeds",
+   "status": "PASS"
+  },
+  {
+   "check": "key metrics missing in < 5% of runs",
+   "status": "PASS"
+  },
+  {
+   "check": "exposed-patient upload attack measured for F111, B1 and B10 in >= 90% of runs",
+   "status": "PASS"
+  },
+  {
+   "check": "the canary audit detects planted patients without DP (B0 canary AUC >= 0.70)",
+   "status": "WARN"
+  },
+  {
+   "check": "calibrated membership attack on ordinary patients without DP (B0 AUC, informative only)",
+   "status": "PASS"
+  },
+  {
+   "check": "pre-specified primary hypotheses supported after Holm (TABLE 3a)",
+   "status": "WARN"
+  },
+  {
+   "check": "DP learning rate chosen inside its public calibration grid",
+   "status": "PASS"
+  },
+  {
+   "check": "training exposure predicts the attack score under DP-SGD (B1 Spearman > 0)",
+   "status": "PASS"
+  },
+  {
+   "check": "minority stress test completed",
+   "status": "PASS"
+  },
+  {
+   "check": "explanations compared with a non-private reference in >= 90% of runs",
+   "status": "PASS"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "arm": "B1_dpsgd_uniform",
+  "name": "DP-SGD",
+  "eps": 2.0,
+  "auroc": 0.5644,
+  "auroc_worst": 0.5592,
+  "attack_exposed": 0.5632,
+  "attack_all": 0.5163,
+  "eps_exposed": 1.963,
+  "eo": 0.0006
+ },
+ {
+  "arm": "B1_dpsgd_uniform",
+  "name": "DP-SGD",
+  "eps": 4.0,
+  "auroc": 0.6561,
+  "auroc_worst": 0.6572,
+  "attack_exposed": 0.5928,
+  "attack_all": 0.5586,
+  "eps_exposed": 3.881,
+  "eo": 0.0078
+ },
+ {
+  "arm": "B1_dpsgd_uniform",
+  "name": "DP-SGD",
+  "eps": 8.0,
+  "auroc": 0.673,
+  "auroc_worst": 0.6738,
+  "attack_exposed": 0.5957,
+  "attack_all": 0.5551,
+  "eps_exposed": 7.72,
+  "eo": 0.003
+ },
+ {
+  "arm": "B1_dpsgd_uniform",
+  "name": "DP-SGD",
+  "eps": 16.0,
+  "auroc": 0.6785,
+  "auroc_worst": 0.6801,
+  "attack_exposed": 0.5989,
+  "attack_all": 0.553,
+  "eps_exposed": 15.356,
+  "eo": 0.0076
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "eps": 2.0,
+  "auroc": 0.6279,
+  "auroc_worst": 0.6258,
+  "attack_exposed": 0.5564,
+  "attack_all": 0.5232,
+  "eps_exposed": 1.95,
+  "eo": 0.0008
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "eps": 4.0,
+  "auroc": 0.6631,
+  "auroc_worst": 0.6563,
+  "attack_exposed": 0.5624,
+  "attack_all": 0.5322,
+  "eps_exposed": 3.861,
+  "eo": 0.0015
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "eps": 8.0,
+  "auroc": 0.676,
+  "auroc_worst": 0.6782,
+  "attack_exposed": 0.5843,
+  "attack_all": 0.5435,
+  "eps_exposed": 7.67,
+  "eo": 0.0041
+ },
+ {
+  "arm": "F001_guided",
+  "name": "Guided subspace",
+  "eps": 16.0,
+  "auroc": 0.6734,
+  "auroc_worst": 0.6743,
+  "attack_exposed": 0.5723,
+  "attack_all": 0.5504,
+  "eps_exposed": 15.293,
+  "eo": 0.0046
+ },
+ {
+  "arm": "F111_caredp",
+  "name": "CARE-DP (ours)",
+  "eps": 2.0,
+  "auroc": 0.6183,
+  "auroc_worst": 0.6169,
+  "attack_exposed": 0.5418,
+  "attack_all": 0.4973,
+  "eps_exposed": 1.057,
+  "eo": 0.0301
+ },
+ {
+  "arm": "F111_caredp",
+  "name": "CARE-DP (ours)",
+  "eps": 4.0,
+  "auroc": 0.6534,
+  "auroc_worst": 0.646,
+  "attack_exposed": 0.5357,
+  "attack_all": 0.5198,
+  "eps_exposed": 2.006,
+  "eo": 0.042
+ },
+ {
+  "arm": "F111_caredp",
+  "name": "CARE-DP (ours)",
+  "eps": 8.0,
+  "auroc": 0.6602,
+  "auroc_worst": 0.6624,
+  "attack_exposed": 0.5368,
+  "attack_all": 0.5273,
+  "eps_exposed": 3.802,
+  "eo": 0.0057
+ },
+ {
+  "arm": "F111_caredp",
+  "name": "CARE-DP (ours)",
+  "eps": 16.0,
+  "auroc": 0.6686,
+  "auroc_worst": 0.6717,
+  "attack_exposed": 0.5513,
+  "attack_all": 0.5286,
+  "eps_exposed": 6.917,
+  "eo": 0.0244
+ }
+]

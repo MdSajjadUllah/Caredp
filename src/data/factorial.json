@@ -1,0 +1,282 @@
+[
+ {
+  "metric": "auroc",
+  "term": "P_tiers",
+  "effect": -0.0095,
+  "lo": -0.01166,
+  "hi": -0.00734,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "auroc",
+  "term": "F_fair",
+  "effect": -0.00036,
+  "lo": -0.00251,
+  "hi": 0.0018,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc",
+  "term": "M_guided",
+  "effect": 0.0114,
+  "lo": 0.00924,
+  "hi": 0.01356,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "auroc",
+  "term": "PxF",
+  "effect": -0.00027,
+  "lo": -0.00243,
+  "hi": 0.00189,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc",
+  "term": "PxM",
+  "effect": -0.00052,
+  "lo": -0.00268,
+  "hi": 0.00163,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc",
+  "term": "FxM",
+  "effect": -0.00012,
+  "lo": -0.00228,
+  "hi": 0.00203,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc",
+  "term": "PxFxM",
+  "effect": -0.00027,
+  "lo": -0.00243,
+  "hi": 0.00188,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "P_tiers",
+  "effect": -0.00949,
+  "lo": -0.01162,
+  "hi": -0.00736,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "F_fair",
+  "effect": -7e-05,
+  "lo": -0.0022,
+  "hi": 0.00206,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "M_guided",
+  "effect": 0.01018,
+  "lo": 0.00805,
+  "hi": 0.01231,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "PxF",
+  "effect": -4e-05,
+  "lo": -0.00217,
+  "hi": 0.00209,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "PxM",
+  "effect": -0.00096,
+  "lo": -0.00309,
+  "hi": 0.00117,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "FxM",
+  "effect": 0.00018,
+  "lo": -0.00195,
+  "hi": 0.00231,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "auroc_worst",
+  "term": "PxFxM",
+  "effect": -4e-05,
+  "lo": -0.00217,
+  "hi": 0.00209,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "P_tiers",
+  "effect": 0.00085,
+  "lo": -0.00409,
+  "hi": 0.00579,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "F_fair",
+  "effect": 8e-05,
+  "lo": -0.00486,
+  "hi": 0.00502,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "M_guided",
+  "effect": -0.01539,
+  "lo": -0.02033,
+  "hi": -0.01045,
+  "p_holm": 7e-05
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "PxF",
+  "effect": -0.00202,
+  "lo": -0.00696,
+  "hi": 0.00292,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "PxM",
+  "effect": 0.00225,
+  "lo": -0.00269,
+  "hi": 0.00719,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "FxM",
+  "effect": 0.00087,
+  "lo": -0.00407,
+  "hi": 0.00581,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "eo_std_diff",
+  "term": "PxFxM",
+  "effect": -0.00249,
+  "lo": -0.00743,
+  "hi": 0.00245,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "P_tiers",
+  "effect": -1.68976,
+  "lo": -1.79442,
+  "hi": -1.5851,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "F_fair",
+  "effect": -0.06715,
+  "lo": -0.17181,
+  "hi": 0.03751,
+  "p_holm": 0.76156
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "M_guided",
+  "effect": -0.09253,
+  "lo": -0.19719,
+  "hi": 0.01213,
+  "p_holm": 0.39381
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "PxF",
+  "effect": -0.01007,
+  "lo": -0.11473,
+  "hi": 0.09459,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "PxM",
+  "effect": -0.09745,
+  "lo": -0.20211,
+  "hi": 0.00721,
+  "p_holm": 0.39381
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "FxM",
+  "effect": 0.00477,
+  "lo": -0.09989,
+  "hi": 0.10943,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "real_eps_p95",
+  "term": "PxFxM",
+  "effect": 0.01483,
+  "lo": -0.08983,
+  "hi": 0.11949,
+  "p_holm": 1.0
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "P_tiers",
+  "effect": -3.81678,
+  "lo": -3.88723,
+  "hi": -3.74633,
+  "p_holm": 0.0
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "F_fair",
+  "effect": -0.05719,
+  "lo": -0.12764,
+  "hi": 0.01326,
+  "p_holm": 0.41436
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "M_guided",
+  "effect": 0.07349,
+  "lo": 0.00304,
+  "hi": 0.14394,
+  "p_holm": 0.23331
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "PxF",
+  "effect": 0.03744,
+  "lo": -0.03302,
+  "hi": 0.10789,
+  "p_holm": 0.82062
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "PxM",
+  "effect": 0.07485,
+  "lo": 0.0044,
+  "hi": 0.1453,
+  "p_holm": 0.23331
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "FxM",
+  "effect": 0.02837,
+  "lo": -0.04208,
+  "hi": 0.09882,
+  "p_holm": 0.82062
+ },
+ {
+  "metric": "real_eps_exposed_mean",
+  "term": "PxFxM",
+  "effect": -0.01706,
+  "lo": -0.08751,
+  "hi": 0.05339,
+  "p_holm": 0.82062
+ }
+]

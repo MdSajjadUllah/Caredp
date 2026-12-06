@@ -1,0 +1,53 @@
+{
+  "chosen": "sex",
+  "signature": "98de997b2d3aea99",
+  "candidates": [
+    "sex",
+    "age"
+  ],
+  "rule": "largest class-standardised EO gap above its patient-level permutation null (z score) on the public split",
+  "screening_model": "uniform DP-SGD baseline (no group information in training), headline seed and epsilon",
+  "test_split_used": false,
+  "screen_minutes": 0.04,
+  "decided": "2026-12-03 14:59:40",
+  "table": [
+    {
+      "attribute": "sex",
+      "groups": "M, F",
+      "group_images": "5180, 3820",
+      "eo_std_public": 0.017821982047614843,
+      "null_mean": 0.019135932733147558,
+      "null_p95": 0.0443462776146138,
+      "excess_over_null": -0.0013139506855327152,
+      "z_vs_null": -0.09267779256354113,
+      "p_permutation": 0.46766169154228854,
+      "groups_compared": 2,
+      "class_coverage": 1.0,
+      "lowest_tpr_group": "F",
+      "eo_macro_public": 0.03664251212345229,
+      "auroc_gap_public": 0.0023409277226361658,
+      "controller_split_gap": 0.00982283406878201,
+      "controller_split_threshold": 0.02637991215309375,
+      "controller_deadband_passed": false
+    },
+    {
+      "attribute": "age",
+      "groups": "age_lt40, age_40to59, age_ge60",
+      "group_images": "2896, 4064, 2040",
+      "eo_std_public": 0.026018784163930886,
+      "null_mean": 0.032617518195163904,
+      "null_p95": 0.06328857462202914,
+      "excess_over_null": -0.006598734031233018,
+      "z_vs_null": -0.36468895132472057,
+      "p_permutation": 0.6119402985074627,
+      "groups_compared": 3,
+      "class_coverage": 0.9810302282541641,
+      "lowest_tpr_group": "age_lt40",
+      "eo_macro_public": 0.06636818047342935,
+      "auroc_gap_public": 0.049819908740132535,
+      "controller_split_gap": 0.047699724666201926,
+      "controller_split_threshold": 0.043747661307698124,
+      "controller_deadband_passed": true
+    }
+  ]
+}

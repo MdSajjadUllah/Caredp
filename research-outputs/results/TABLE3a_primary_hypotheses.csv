@@ -1,0 +1,6 @@
+id,claim,arm,versus,metric,test,margin,paired_seeds,mean_difference,ci95_lo,ci95_hi,t,p_one_sided,p_holm,supported
+H1,"CARE-DP keeps the accuracy of DP-SGD (non-inferiority, margin 0.01 AUROC)",F111_caredp,B1_dpsgd_uniform,auroc,noninferior,0.01,5,-0.012262734020932387,-0.018712540163912803,-0.00581292787795197,-0.9740380807599294,0.8074038786547793,1.0,False
+H2,CARE-DP narrows the equal-opportunity gap that DP-SGD opens,F111_caredp,B1_dpsgd_uniform,eo_std_diff,lower,,5,0.0026896383276848123,-0.0035067000817140272,0.008885976737083651,-1.2051687103347504,0.8527203446621396,1.0,False
+H3,CARE-DP lowers the empirical leakage of planted atypical patients,F111_caredp,B1_dpsgd_uniform,canary_auc,lower,,5,-0.005062499999999992,-0.033424616255931905,0.023299616255931917,0.4955819663888467,0.32309059220968384,1.0,False
+H4,the guided subspace beats top-k with error feedback at equal bytes,F001_guided,B9_dp_topk_ef,auroc,higher,,5,0.006697029344189587,0.003742914763727109,0.009651143924652064,6.2942495409674395,0.0016277309511065583,0.008138654755532791,True
+H5,giving only the exposed patients the stronger budget costs less accuracy than giving it to all,F111_caredp,B1e4_dpsgd_eps4,auroc,higher,,5,-0.0010444511887532481,-0.012063682066307396,0.009974779688800901,-0.2631636838228797,0.5972879330340719,1.0,False

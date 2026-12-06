@@ -1,0 +1,211 @@
+{
+ "nih": {
+  "images": 112120,
+  "patients": 30805,
+  "sex": {
+   "M": 63340,
+   "F": 48780
+  },
+  "view": {
+   "PA": 67310,
+   "AP": 44810
+  },
+  "no_finding": 60361,
+  "labels": {
+   "Atelectasis": 11559,
+   "Cardiomegaly": 2776,
+   "Consolidation": 4667,
+   "Edema": 2303,
+   "Effusion": 13317,
+   "Emphysema": 2516,
+   "Fibrosis": 1686,
+   "Hernia": 227,
+   "Infiltration": 19894,
+   "Mass": 5782,
+   "Nodule": 6331,
+   "Pleural_Thickening": 3385,
+   "Pneumonia": 1431,
+   "Pneumothorax": 5302
+  },
+  "labels_per_image": {
+   "0": 60361,
+   "1": 30963,
+   "2": 14306,
+   "3+": 6490
+  },
+  "age_hist": [
+   {
+    "bin": "0-9",
+    "count": 1403
+   },
+   {
+    "bin": "10-19",
+    "count": 5421
+   },
+   {
+    "bin": "20-29",
+    "count": 12798
+   },
+   {
+    "bin": "30-39",
+    "count": 16313
+   },
+   {
+    "bin": "40-49",
+    "count": 21731
+   },
+   {
+    "bin": "50-59",
+    "count": 27406
+   },
+   {
+    "bin": "60-69",
+    "count": 19272
+   },
+   {
+    "bin": "70-79",
+    "count": 6641
+   },
+   {
+    "bin": "80-89",
+    "count": 1054
+   },
+   {
+    "bin": "90+",
+    "count": 81
+   }
+  ],
+  "age_median": 49.0,
+  "images_per_patient_mean": 3.64,
+  "images_per_patient_max": 184,
+  "official_trainval": 86524,
+  "official_test": 25596,
+  "bbox_boxes": 984,
+  "bbox_images": 880,
+  "bbox_by_label": {
+   "Atelectasis": 180,
+   "Effusion": 153,
+   "Cardiomegaly": 146,
+   "Infiltrate": 123,
+   "Pneumonia": 120,
+   "Pneumothorax": 98,
+   "Mass": 85,
+   "Nodule": 79
+  },
+  "resolution": "1024 x 1024 PNG (downsampled from original scans)"
+ },
+ "chexpert": {
+  "images": 223414,
+  "patients": 64540,
+  "view": {
+   "Frontal": 191027,
+   "Lateral": 32387
+  },
+  "frontal_images": 191027,
+  "sex": {
+   "Male": 112151,
+   "Female": 78875
+  },
+  "age_median": 62.0,
+  "labels": [
+   {
+    "label": "No Finding",
+    "positive": 16974,
+    "uncertain": 0,
+    "negative": 0,
+    "blank": 174053
+   },
+   {
+    "label": "Enlarged Cardiomediastinum",
+    "positive": 9187,
+    "uncertain": 10286,
+    "negative": 15345,
+    "blank": 156209
+   },
+   {
+    "label": "Cardiomegaly",
+    "positive": 23385,
+    "uncertain": 6707,
+    "negative": 7869,
+    "blank": 153066
+   },
+   {
+    "label": "Lung Opacity",
+    "positive": 94211,
+    "uncertain": 4431,
+    "negative": 5051,
+    "blank": 87334
+   },
+   {
+    "label": "Lung Lesion",
+    "positive": 7040,
+    "uncertain": 1108,
+    "negative": 776,
+    "blank": 182103
+   },
+   {
+    "label": "Edema",
+    "positive": 49675,
+    "uncertain": 11818,
+    "negative": 15915,
+    "blank": 113619
+   },
+   {
+    "label": "Consolidation",
+    "positive": 12983,
+    "uncertain": 24381,
+    "negative": 19608,
+    "blank": 134055
+   },
+   {
+    "label": "Pneumonia",
+    "positive": 4675,
+    "uncertain": 15981,
+    "negative": 1875,
+    "blank": 168496
+   },
+   {
+    "label": "Atelectasis",
+    "positive": 29720,
+    "uncertain": 29863,
+    "negative": 1025,
+    "blank": 130419
+   },
+   {
+    "label": "Pneumothorax",
+    "positive": 17693,
+    "uncertain": 2708,
+    "negative": 47823,
+    "blank": 122803
+   },
+   {
+    "label": "Pleural Effusion",
+    "positive": 76899,
+    "uncertain": 9578,
+    "negative": 25299,
+    "blank": 79251
+   },
+   {
+    "label": "Pleural Other",
+    "positive": 2505,
+    "uncertain": 1812,
+    "negative": 209,
+    "blank": 186501
+   },
+   {
+    "label": "Fracture",
+    "positive": 7436,
+    "uncertain": 499,
+    "negative": 1993,
+    "blank": 181099
+   },
+   {
+    "label": "Support Devices",
+    "positive": 107170,
+    "uncertain": 915,
+    "negative": 5340,
+    "blank": 77602
+   }
+  ]
+ }
+}

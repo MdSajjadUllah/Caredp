@@ -1,0 +1,74 @@
+[
+ {
+  "tag": "A_three_tiers",
+  "name": "Three privacy tiers instead of two",
+  "auroc": 0.6643,
+  "d_auroc": 0.0041,
+  "eps_exposed": 3.576,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_fair_hard",
+  "name": "Hard instead of soft fairness deadband",
+  "auroc": 0.6678,
+  "d_auroc": 0.0076,
+  "eps_exposed": 3.746,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_no_norm",
+  "name": "No release normalisation",
+  "auroc": 0.6656,
+  "d_auroc": 0.0054,
+  "eps_exposed": 3.778,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_no_quant",
+  "name": "Float32 upload instead of 8-bit",
+  "auroc": 0.6616,
+  "d_auroc": 0.0014,
+  "eps_exposed": 3.799,
+  "mb": 6.721
+ },
+ {
+  "tag": "A_thr_global",
+  "name": "Global instead of per-group thresholds",
+  "auroc": 0.6623,
+  "d_auroc": 0.0021,
+  "eps_exposed": 3.767,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_guided_half",
+  "name": "50% instead of 80% guided coordinates",
+  "auroc": 0.662,
+  "d_auroc": 0.0018,
+  "eps_exposed": 3.77,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_risk_knn",
+  "name": "k-NN atypicality instead of gradient exposure",
+  "auroc": 0.6687,
+  "d_auroc": 0.0085,
+  "eps_exposed": 5.917,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_unit_image",
+  "name": "Privacy unit = image instead of patient",
+  "auroc": 0.707,
+  "d_auroc": 0.0468,
+  "eps_exposed": 4.357,
+  "mb": 1.68
+ },
+ {
+  "tag": "A_iid",
+  "name": "Identical (IID) hospitals instead of non-IID",
+  "auroc": 0.662,
+  "d_auroc": 0.0018,
+  "eps_exposed": 3.902,
+  "mb": 1.68
+ }
+]
